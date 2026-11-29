@@ -206,6 +206,11 @@ Nessus - Vulnerability Scanner Software \
 https://www.tenable.com/buy  
 ~50% off (depending on taxes) with code: `takehalf`
 
+**HOL Guard** - A firewall for any AI agent. It sits between an agent and the tools it uses and checks actions before they execute. It blocks destructive deletes, malicious package installs, and leaks of private keys and credentials :new: \
+https://hol.org/guard  
+30% off with code: `PROTECT-YOUR-AGENT` \
+Deal ends: Unknown
+
 ## Online Courses & Training
 **TheXero Training Academy** - Premium Offensive Cybersecurity + Wireless Hacking Training \
 https://training.thexero.co.uk/p/2025-black-friday-sale  
