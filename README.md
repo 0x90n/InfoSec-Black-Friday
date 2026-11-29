@@ -207,7 +207,7 @@ https://www.tenable.com/buy
 ~50% off (depending on taxes) with code: `takehalf`
 
 **ProWebLook** - OSINT & Verification API Suite (62-DNSBL Blacklist Checker, Phone/Carrier/VoIP Validator, Caller ID, WhatsApp Checker, Email Verifier, Sub-10ms Edge GeoIP, Social Scrapers & 19-tool MCP Server) \
-https://proweblook.com/pricing  
+https://proweblook.com/black-friday  
 30% OFF all never-expiring one-time credit packs & subscriptions (up to 44% off Annual) with code: `BFCM2026` \
 Deal ends: 16th December 2026
 
