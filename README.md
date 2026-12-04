@@ -208,8 +208,8 @@ https://www.tenable.com/buy
 
 **Scanify** - URL, file and IP scanner for phishing and malware checks \
 https://scanify.to/pricing  
-Pro for $1 \
-Deal ends: 19th December
+Christmas: 30% off monthly Pro, $6.99/month for 3 months, then $10/month (CHRISTMASPRO); 50% off Lifetime Pro, $59 to $29.50 (CHRISTMAS); 50% off the 7-day pass, $5 to $2.50 (CHRISTMASPASS). Ends January 9, 2027 (UTC). \
+Deal ends: January 9, 2027 (UTC)
 
 ## Online Courses & Training
 **TheXero Training Academy** - Premium Offensive Cybersecurity + Wireless Hacking Training \
